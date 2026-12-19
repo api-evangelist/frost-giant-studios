@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Frost Giant Studios is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Frost Giant Studios is an independent game development studio based in Orange County, California. Their mission is to bring real-time strategy (RTS) games to a broader audience, exemplified by projects like Stormgate. The team includes veterans from StarCraft II, Warcraft III, and Blizzard Esports, focusing on cooperative gameplay, esports, and narrative-driven RTS experiences. They aim to innovate in the genre while engaging the community through feedback and transparent development processes.
 
-**Areas:** Company
+**Areas:** Game Development · Real-Time Strategy · PC Games · Esports
 
 ## Frost Giant Studios on APIs.io
 
@@ -86,11 +86,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.frostgiant.com)
+- [Privacy policy](https://frostgiant.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
